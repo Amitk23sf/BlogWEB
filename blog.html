@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BloomBlog | Article</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="details">
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="brand" href="index.html">BloomBlog</a>
+        <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="create.html">Create Blog</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span>☀</span>
+            <span>🌙</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <article class="blog-detail" id="blogDetail">
+        <!-- populated via JS -->
+      </article>
+
+      <section class="comments-card" id="commentsSection">
+        <h2>Comments</h2>
+        <div id="commentsList" class="comments-list"></div>
+        <form id="commentForm" class="comment-form">
+          <div class="form-field">
+            <label for="commentName">Name</label>
+            <input id="commentName" type="text" required placeholder="Jane Doe" />
+          </div>
+          <div class="form-field">
+            <label for="commentMessage">Message</label>
+            <textarea
+              id="commentMessage"
+              rows="3"
+              required
+              placeholder="Share your thoughts..."
+            ></textarea>
+          </div>
+          <button class="btn primary" type="submit">Post Comment</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> BloomBlog.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

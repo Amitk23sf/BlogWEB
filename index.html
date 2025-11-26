@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BloomBlog | Fresh Stories Daily</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="brand" href="index.html">BloomBlog</a>
+        <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="create.html">Create Blog</a>
+          <a href="#explore">Explore</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span>☀</span>
+            <span>🌙</span>
+          </button>
+        </div>
+      </nav>
+      <section class="hero" id="explore">
+        <div class="hero-content">
+          <p class="eyebrow">Fresh perspectives every day</p>
+          <h1>Stories that inspire, inform, and ignite ideas.</h1>
+          <p class="subtitle">
+            Browse curated articles, dive into your favorite categories, and
+            craft your own voice with our simple publishing tools.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="create.html">Write a Blog</a>
+            <a class="btn ghost" href="blog.html?id=1">Read a Feature</a>
+          </div>
+        </div>
+        <div class="hero-waves" aria-hidden="true"></div>
+      </section>
+    </header>
+
+    <main class="layout">
+      <section class="filters-card">
+        <div class="search-control">
+          <label for="searchInput">Search</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search by title or content..."
+          />
+        </div>
+        <div class="search-control">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+        <div class="search-control">
+          <label for="sortSelect">Sort by</label>
+          <select id="sortSelect">
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="az">Title A-Z</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="blog-grid" id="blogList" aria-live="polite"></section>
+      <p class="empty-state" id="emptyState" hidden>
+        No blogs match your search. Try another keyword or filter.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> BloomBlog. Crafted with HTML, CSS & JS.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="create.html">Write</a>
+        <a href="blog.html?id=1">Featured</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
